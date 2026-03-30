@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار تفاعلي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <h1>اختبار الكتاب المقدس</h1>
+        <div id="question-container">
+            <div id="question">ما هو اسم أول إنسان خلقه الله؟</div>
+            <button class="answer-btn">نوح</button>
+            <button class="answer-btn">إبراهيم</button>
+            <button class="answer-btn">موسى</button>
+            <button class="answer-btn">داود</button>
+        </div>
+        <button id="next-btn">التالي</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.app {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+}
+
+.answer-btn {
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.answer-btn:hover {
+    background-color: #0056b3;
+}
+const nextButton = document.getElementById('next-btn');
+const questionContainer = document.getElementById('question-container');
+
+nextButton.addEventListener('click', () => {
+    // هنا يمكنك إضافة منطق الانتقال إلى السؤال التالي
+    alert('جميع الخيارات خاطئة!'); // رسالة توضيحية
+});
+
+// إضافة حدث للنقر على الأزرار
+const answerButtons = document.querySelectorAll('.answer-btn');
+answerButtons.forEach(button => {
+    button.addEventListener('click', () => {
+        alert('إجابة خاطئة!'); // رسالة توضيحية
+    });
+});
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>صفحة الإدارة</title>
+</head>
+<body>
+    <h1>إدارة الإجابات الصحيحة</h1>
+    <form>
+        <label for="correct-answer">الإجابة الصحيحة:</label>
+        <input type="text" id="correct-answer" name="correct-answer">
+        <button type="submit">تحديث</button>
+    </form>
+</body>
+</html>
